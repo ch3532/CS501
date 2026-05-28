@@ -51,14 +51,17 @@ public class Personal LibraryApp {
   public int showMenu() {
     System.out.println();
     System.out.println("Please choose an option:");
-    System.out.println(" 1. ");
-    System.out.println(" 2. ");
-    System.out.println(" 3. ");
-    System.out.println(" 4. ");
-    System.out.println(" 5. ");
-    System.out.println(" 6. ");
-    System.out.println(" 7. ");
-    System.out.println(" 0. ");
+    System.out.println(" 1. Search the catalog by title");
+    System.out.println(" 2. Search the catalog by author");
+    System.out.println(" 3. Search the catalog by category (Fiction/Nonfiction)");
+    System.out.println(" 4. Check a book out to a patron");
+    System.out.println(" 5. Return a book");
+    System.out.println(" 6. View a patron's current loans");
+    System.out.println(" 7. Add a new book to the catalog");
+    System.out.println(" 0. Quit");
     System.out.println("Enter your choice (0-7): ");
     return readValidationInt(0, 7);
   }
+
+  // --- Search Options ---
+  
