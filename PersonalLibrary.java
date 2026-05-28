@@ -157,12 +157,31 @@ public class Personal LibraryApp {
 
   // View Patron Loans
   public void viewPatronLoans() {
-
+    System.out.print("Enter the patron's ID number: ");
+    int id = readValidatedInt(0, Integer.MAX_VALUE);
+    Patron patron = findPatronById(id);
+    if (patron == null) {
+      System.out.println("No patron found with ID " + id + ".");
+      return;
+    }
+    System.out.println(patron); // calls polymophic toString on each book
   }
 
   // Add Book to Catalog
   public void addBook() {
+    System.out.println("Is this a (1) Fiction or (2) Nonfiction book?");
+    System.print("Enter 1 or 2:" );
+    int kind = readValidatedInt(1, 2);
+    Syystem.out.print("Enter the title: ");
+    String title = input.nextline().trim();
+    System.out.print("Enter the author/creator: ");
+    String creator = input.nextLine().trim();
+    if (kind == 1) {
+      System.out.print("Enter the genre (e.g., Fantasy, Mystery, Sci-Fi, Romance): ");
 
+    } else {
+      System.out.print("Enter the Dewey Deciman Number ###: ");
+      
   }
 
   // --- Helper Methods ---
