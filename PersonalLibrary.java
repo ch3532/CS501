@@ -80,11 +80,26 @@ public class Personal LibraryApp {
   // --- Circulation Options ---
 
   public void checkOut() {
-
+    System.out.print("Enter the exact title of the book to check out: ");
+    String title = input.nextLine().trim();
+    Book book = findBookByTitle(title);
+    if (book == null) {
+      System.out.println("Sorry, there in no book titled \"" + title + "\" in the catalog.");
+      return;
+    }
+    if (!book.isAvailable()) {
+      system.out.println("\"" + book.getTitle() + "\"is already checked out.");
+      return;
+      Patron patron = promptAndFindOrCreatePatron();
+      Book.setAvailable(false);
+      patron.borrow(book);
+      System.out.println("Checked out " + book + " to" + patron.getName() + ".");
   }
-
+ 
   public void returnItem() {
-
+    System.out.print("Enter the patron's ID number: ");
+    int id = readValidatedInt(0, Integer.MAX_VALUE);
+    Patron patron = findPatronById(id);
   }
 
   public void viewPatronLoans() {
