@@ -79,6 +79,7 @@ public class Personal LibraryApp {
     
   // --- Circulation Options ---
 
+  // Checkout Book
   public void checkOut() {
     System.out.print("Enter the exact title of the book to check out: ");
     String title = input.nextLine().trim();
@@ -90,22 +91,40 @@ public class Personal LibraryApp {
     if (!book.isAvailable()) {
       system.out.println("\"" + book.getTitle() + "\"is already checked out.");
       return;
-      Patron patron = promptAndFindOrCreatePatron();
-      Book.setAvailable(false);
-      patron.borrow(book);
-      System.out.println("Checked out " + book + " to" + patron.getName() + ".");
+    }
+    Patron patron = promptAndFindOrCreatePatron();
+    Book.setAvailable(false);
+    patron.borrow(book);
+    System.out.println("Checked out " + book + " to" + patron.getName() + ".");
   }
- 
+
+  // Return Book
   public void returnItem() {
     System.out.print("Enter the patron's ID number: ");
     int id = readValidatedInt(0, Integer.MAX_VALUE);
     Patron patron = findPatronById(id);
+    if (patron == null) {
+      System.out.println("No patron found with ID " + id + ".");
+      return;
+    }
+    System.out.print("Enter the exact title of the book to return: ");
+    String title = input.nextLine().trim();
+    Book book = findBookTitle(title);
+    if (book == null || !patron.hasbook(book)) {
+      System.out.println(patron.getName() + " does not currently have that book.");
+      return;
+    }
+    patron.returnBook(book);
+    book.setavailable(true);
+    System.outprintln("Returned: " + book + ".");
   }
 
+  // View Patron Loans
   public void viewPatronLoans() {
 
   }
 
+  // Add Book to Catalog
   public void addBook() {
 
   }
