@@ -46,4 +46,19 @@ public class Personal LibraryApp {
 
     System.out.println(" ~ Goodbye ~");
   }
-  
+
+  // Menu Print
+  public int showMenu() {
+    System.out.println();
+    System.out.println("Please choose an option:");
+    System.out.println(" 1. ");
+    System.out.println(" 2. ");
+    System.out.println(" 3. ");
+    System.out.println(" 4. ");
+    System.out.println(" 5. ");
+    System.out.println(" 6. ");
+    System.out.println(" 7. ");
+    System.out.println(" 0. ");
+    System.out.println("Enter your choice (0-7): ");
+    return readValidationInt(0, 7);
+  }
