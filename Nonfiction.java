@@ -4,21 +4,21 @@
 public class Nonfiction extends Book {
   private String deweyDecimal;
 
-  public Nonfiction(String title, String creator, String genre) {
+  public Nonfiction(String title, String creator, String deweyDecimal) {
     super(title, creator);
-    this.genre = genre;
+    this.deweyDecimal = deweyDecimal;
   }
 
-  public String getGenre() {
-    return genre;
+  public String getDeweyDecimal() {
+    return DeweyDecimal;
   }
 
-  public void setGenre(String g) {
-    this.genre = g;
+  public void setDeweyDecimal(String d) {
+    this.deweyDecimal = d;
   }
 
   // Subclass override
   public String toString() {
-    return super.toString() + " (Fiction / " + genre + ")";
+    return super.toString() + " (Nonfiction / Dewey " + genre + ")";
   }
 }
