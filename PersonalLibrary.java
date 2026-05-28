@@ -33,14 +33,14 @@ public class Personal LibraryApp {
     do {
         choice = app.showMenu();
         switch (choice) {
-          case 1:
-          case 2:
-          case 3:
-          case 4:
-          case 5:
-          case 6:
-          case 7:
-          case 0:
+          case 1: app.searchByTitle();     break;
+          case 2: app.searchByAuthor();    break;
+          case 3: app.searchByCategory();  break;
+          case 4: app.checkOut();          break;
+          case 5: app.returnItem();        break;
+          case 6: app.viewPatronLoans();   break;
+          case 7: app.addBook();           break;
+          case 0: break;  // quit handled by loop condition
         }
     } while (choice != 0);
 
