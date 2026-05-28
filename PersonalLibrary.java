@@ -64,4 +64,80 @@ public class Personal LibraryApp {
   }
 
   // --- Search Options ---
-  
+
+  public void searchByTitle () {
+
+  }
+    
+  public void searchByAuthor ()
+
+  }
+
+  public void searchByCategory() {
+
+  }
+    
+  // --- Circulation Options ---
+
+  public void checkOut() {
+
+  }
+
+  public void returnItem() {
+
+  }
+
+  public void viewPatronLoans() {
+
+  }
+
+  public void addBook() {
+
+  }
+
+  // --- Helper Methods ---
+
+  public int readValidatedInt (int min, int max) {
+
+  }
+
+  public boolean categoryMatches (Book b, String category) {
+
+  }
+
+  public Book findBookByTitle(String title) {
+
+  }
+
+  public Patron findPatronById(int id) {
+
+  }
+
+  private Patron promptAndFindOrCreatePatron() {
+
+  }
+
+  public void addToCatalog(Book b) {
+    catalog.add(b);
+  }
+
+  public void registerPatron(Patron p) {
+    patronsadd(p);
+  }
+
+  public ArrayList<Book> getCatalog() {
+    return catalog;
+  }
+
+  public ArrayList<Patron> getPatrons() {
+    return patrons;
+  }
+
+  // Starting Catalog
+
+  public void seedSampleData() {
+    addToCatalog(new Fiction("", "", ""));
+    addToCalalog(new Nonfiction("", "", ""));
+    registerPatron(new Patron("", ###));
+  }
+}
