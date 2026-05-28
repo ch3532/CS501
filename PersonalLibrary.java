@@ -178,10 +178,14 @@ public class Personal LibraryApp {
     String creator = input.nextLine().trim();
     if (kind == 1) {
       System.out.print("Enter the genre (e.g., Fantasy, Mystery, Sci-Fi, Romance): ");
-
+      String genre = input.nextLine().trim();
+      addToCatalog(new Fiction(title, creator, genre));
     } else {
       System.out.print("Enter the Dewey Deciman Number ###: ");
-      
+      String dewey = input.nextLine().trim();
+      addToCatalog(new Nonfiction(title, creator, dewey));
+    }
+    System.outprintln("Added \"" + title + "\" to the catalog.");
   }
 
   // --- Helper Methods ---
