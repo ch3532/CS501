@@ -191,7 +191,19 @@ public class Personal LibraryApp {
   // --- Helper Methods ---
 
   public int readValidatedInt (int min, int max) {
-
+    while (true) {
+      if (input.hasNextInt()) {
+        int value = input.nextInt();
+        input.nextLine(); // Consume rest of the line
+        if (value >= min && value <= max) {
+          return value;
+        }
+        System.out.println("Please enter a number between " + min + " and " + max + ".");
+      } else { 
+          System.out.println("Please enter a number between " + min + " and " + max +".");
+          input.nextLine(); // discard invalid line
+      }
+    }
   }
 
   public boolean categoryMatches (Book b, String category) {
