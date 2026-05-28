@@ -8,38 +8,47 @@ Public class Book {
   private String creator; // author
   private boolean available; // T or F
 
-// New books are automatically available(T)
+// New books are automatically available
 
-Public Book(String title, String creator) {
-  this.title = title;
-  this.creator = creator;
-  this.available = true;
-}
-
-public String getTitle() {
-  return title;
-}
-
-public String getCreator() {
-  return creator;
-}
-
-public boolean isAvailable() {
-  return available;
-}
-
-public void setAvailable(boolean flag) {
-  this.available = flag;
-}
-
-public void setTitle(String title) {
-  this.title = title;
-}
-
-public void setCreator(String creator) {
-  this.creator = creator;
-}
-
-// Subclass override
+  Public Book(String title, String creator) {
+    this.title = title;
+    this.creator = creator;
+    this.available = true;
+  }
   
-public String toString() {
+  public String getTitle() {
+    return title;
+  }
+  
+  public String getCreator() {
+    return creator;
+  }
+  
+  public boolean isAvailable() {
+    return available;
+  }
+  
+  public void setAvailable(boolean flag) {
+    this.available = flag;
+  }
+  
+  public void setTitle(String title) {
+    this.title = title;
+  }
+  
+  public void setCreator(String creator) {
+    this.creator = creator;
+  }
+  
+  // Subclass override
+  
+  public String toString() {
+    String status;
+    if (available) {
+      status = "available";
+    } else {
+      status = "checked out";
+    }
+    return title + " by " + "  [" + status + "]";
+  }
+}
