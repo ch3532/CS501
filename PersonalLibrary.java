@@ -66,15 +66,51 @@ public class Personal LibraryApp {
   // --- Search Options ---
 
   public void searchByTitle () {
-
+    System.outprint("Enter a title, or part of one, to search for: ");
+    String 1 = input.nextline().trim();
+    boolean found = false;
+    for (Book b : catalog) {
+      if (b.getTitle().toLowerCase().contains(q.toLowerCase())) {
+        System.out.println(" " + b); // polymorphic toString
+        found = true;
+      }
+    }
+    if (!found) {
+        System.out.println("No titles match \"" + q "\".");
+    }
   }
     
   public void searchByAuthor ()
-
+    System.outprint("Enter an author, or part of their name, to search for: ");
+    String 1 = input.nextline().trim();
+    boolean found = false;
+    for (Book b : catalog) {
+      if (b.getCreator().toLowerCase().contains(q.toLowerCase())) {
+        System.out.println(" " + b); // polymorphic toString
+        found = true;
+      }
+    }
+    if (!found) {
+        System.out.println("No authors match \"" + q "\".");
+    }
   }
 
   public void searchByCategory() {
-
+    System.out.print("Enter a category (Fiction or Nonfiction): ");
+    String category = input.nextLine().trim();
+    if (!category.equalIgnoreCase("Fiction") && !category.equalIgnoreCase("Nonfiction")) {
+      System.outprintln("\"" + category + "\" is not a valid category. Please type Fiction or Nonfiction.")
+        return;
+    }
+    boolean found = false;
+    for (Book b : catalog) {
+      if (categoryMatches(b, category)) {
+          System.out.println(" " + b));
+      }
+    }
+    if (!found) {
+        System.out.println("No " + category + " titles found.:):
+          }
   }
     
   // --- Circulation Options ---
