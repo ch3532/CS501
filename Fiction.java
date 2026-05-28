@@ -4,3 +4,17 @@
 public class Fiction extends Book {
   private String genre;
 
+  public Fiction(String title, String creator, String genre) {
+    super(title, creator);
+    this.genre = genre;
+  }
+
+  public String getGenre() {
+    return genre;
+  }
+
+  public void setGenre(String g) {
+    this.genre = g;
+  }
+
+  // 
