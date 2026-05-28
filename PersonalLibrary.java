@@ -19,4 +19,31 @@ public class Personal LibraryApp {
 
   // Constructor accepts a Scanner
   public PersonalLibrary(Scanner input) {
-    
+    this.catalog = new ArrayList<Book>();
+    this.patrons = new ArrayList<Patron>();
+    this.input = input;
+  }
+
+  public static void main(String[] args) {
+    PersonalLibrary app = new PersonalLibrary();
+    app.seedSampleData();
+    System.out.println("=== Personal Library Lending Tracker ===");
+
+    int choice;
+    do {
+        choice = app.showMenu();
+        switch (choice) {
+          case 1:
+          case 2:
+          case 3:
+          case 4:
+          case 5:
+          case 6:
+          case 7:
+          case 0:
+        }
+    } while (choice != 0);
+
+    System.out.println(" ~ Goodbye ~");
+  }
+  
