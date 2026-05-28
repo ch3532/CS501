@@ -16,3 +16,30 @@ Public Book(String title, String creator) {
   this.available = true;
 }
 
+public String getTitle() {
+  return title;
+}
+
+public String getCreator() {
+  return creator;
+}
+
+public boolean isAvailable() {
+  return available;
+}
+
+public void setAvailable(boolean flag) {
+  this.available = flag;
+}
+
+public void setTitle(String title) {
+  this.title = title;
+}
+
+public void setCreator(String creator) {
+  this.creator = creator;
+}
+
+// Subclass override
+  
+public String toString() {
