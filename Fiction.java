@@ -17,4 +17,8 @@ public class Fiction extends Book {
     this.genre = g;
   }
 
-  // 
+  // Subclass override
+  public String toString() {
+    return super.toString() + " (Fiction / " + genre + ")";
+  }
+}
