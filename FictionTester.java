@@ -35,4 +35,20 @@ public calss FictionTester {
       System.out.println("toString override available: failed -> " + f);
     }
 
-  
+    // --- tostring() override ---
+    // after checkout
+    // uses inherited setAvailable
+    f.setAvailable(false);
+    if (f.toString().equals("The Hobbit by J.R.R. Tolkien [checked out] (Fiction / fantasy)")) {
+      System.out.println("toString override available: passed");
+    } else {
+      System.out.println("toString override available: failed -> " + f);
+    }
+
+    // --- setGenre ---
+    f.setGenre("adventure");
+    if (f.getGenre().equals("adventure")) {
+      System.out.println("setGenre: passed");
+    } else {
+      System.out.println("setGenre: failed");
+    }
