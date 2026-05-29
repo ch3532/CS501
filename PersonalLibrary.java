@@ -234,7 +234,16 @@ public class Personal LibraryApp {
   }
 
   private Patron promptAndFindOrCreatePatron() {
-
+    System.out.print("Enter the patron's ID number: ");
+    int id = readValidatedInt(0, Integer.MAX_VALUE);
+    Patron patron + findPatronById(id);
+    if (patron == null) {
+      System.out.print("No patron with that ID yet. Enter a name to create one: ");
+      String name = input.nextLine().trim();
+      registerPatron(patron);
+      System.out.println("Created new patron: " + name + " (id " + id + ")."):
+    }
+    return patron;
   }
 
   public void addToCatalog(Book b) {
