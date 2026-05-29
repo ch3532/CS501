@@ -29,7 +29,7 @@ public calss NonfictionTester {
     // --- toString() override ---
     // if available
 
-    if (f.toString().equals(" [available] (/) ")) {
+    if (n.toString().equals(" [available] (/) ")) {
       System.out.println("toString override available: passed");
     } else {
       System.out.println("toString override available: failed -> " + n);
@@ -38,8 +38,8 @@ public calss NonfictionTester {
     // --- tostring() override ---
     // after checkout
     // uses inherited setAvailable
-    f.setAvailable(false);
-    if (f.toString().equals("[checked out] (/) ")) {
+    n.setAvailable(false);
+    if (n.toString().equals("[checked out] (/) ")) {
       System.out.println("toString override available: passed");
     } else {
       System.out.println("toString override available: failed -> " + n);
@@ -47,7 +47,7 @@ public calss NonfictionTester {
 
     // --- setDeweyDecimal ---
     n.setDeweyDecimal("");
-    if (f.getGenre().equals("")) {
+    if (n.getGenre().equals("")) {
       System.out.println("setDeweyDecimal: passed");
     } else {
       System.out.println("setDeweyDecimal: failed");
