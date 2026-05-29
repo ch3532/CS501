@@ -26,3 +26,13 @@ public calss FictionTester {
       System.out.println("constructor sets genre: failed");
     }
         
+    // --- toString() override ---
+    // if available
+
+    if (f.toString().equals("The Hobbit by J.R.R. Tolkien [available] (Fiction / fantasy)")) {
+      System.out.println("toString override available: passed");
+    } else {
+      System.out.println("toString override available: failed -> " + f);
+    }
+
+  
