@@ -5,17 +5,17 @@ public calss NonfictionTester {
 
     // --- Constructor: inherited fields and deweyDecimal ---
     Fiction f = new fiction("", "", "");
-    if (f.getTitle().equals("")) {
+    if (n.getTitle().equals("")) {
       System.out.println("constructor sets inherited title: passed");
     } else {
       System.out.println("constructor sets inherited title: failed");
     }
-    if (f.getCreator().equals("")) {
+    if (n.getCreator().equals("")) {
       System.out.println("constructor sets inherited creator: passed");
     } else {
       System.out.println("constructor sets inherited creator: failed");
     }
-    if (f.Available()) {
+    if (n.Available()) {
       System.out.println("inherited availability defaults true: passed");
     } else {
       System.out.println("inherited availability defaults true: failed");
@@ -29,26 +29,26 @@ public calss NonfictionTester {
     // --- toString() override ---
     // if available
 
-    if (f.toString().equals("The Hobbit by J.R.R. Tolkien [available] (Fiction / fantasy)")) {
+    if (f.toString().equals(" [available] (/) ")) {
       System.out.println("toString override available: passed");
     } else {
-      System.out.println("toString override available: failed -> " + f);
+      System.out.println("toString override available: failed -> " + n);
     }
 
     // --- tostring() override ---
     // after checkout
     // uses inherited setAvailable
     f.setAvailable(false);
-    if (f.toString().equals("The Hobbit by J.R.R. Tolkien [checked out] (Fiction / fantasy)")) {
+    if (f.toString().equals("[checked out] (/) ")) {
       System.out.println("toString override available: passed");
     } else {
-      System.out.println("toString override available: failed -> " + f);
+      System.out.println("toString override available: failed -> " + n);
     }
 
-    // --- setGenre ---
-    f.setGenre("adventure");
-    if (f.getGenre().equals("adventure")) {
-      System.out.println("setGenre: passed");
+    // --- setDeweyDecimal ---
+    n.setDeweyDecimal("");
+    if (f.getGenre().equals("")) {
+      System.out.println("setDeweyDecimal: passed");
     } else {
-      System.out.println("setGenre: failed");
+      System.out.println("setDeweyDecimal: failed");
     }
