@@ -207,15 +207,30 @@ public class Personal LibraryApp {
   }
 
   public boolean categoryMatches (Book b, String category) {
-
+    if (category.equalsIgnoreCase("Fiction")) {
+      return b instancesof Fiction:
+      } else { if (category.equalsIgnoreCase("Nonfiction")) {
+        return b instanceof Nonfiction;
+      }
+      return false;        
   }
 
   public Book findBookByTitle(String title) {
-
+    for (Book b : catalog) {
+      if (b.getTitle().equalsIgnoreCase(title)) {
+        return b;
+      }
+    }
+    return null;
   }
 
   public Patron findPatronById(int id) {
-
+    for (Patron p : patrons) {
+      if (p.getId() == id) {
+        return p;
+      }
+    }
+    return null;
   }
 
   private Patron promptAndFindOrCreatePatron() {
