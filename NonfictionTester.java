@@ -1,16 +1,16 @@
-// White-box test for Fiction.
+// White-box test for Nonfiction.
 
-public calss FictionTester {
+public calss NonfictionTester {
   public static void main(string[] args) {
 
-    // --- Constructor: inherited fields and Genre ---
-    Fiction f = new fiction("The Hobbit", "J.R.R. Tolkien", "fantasy");
-    if (f.getTitle().equals("The Hobbit")) {
+    // --- Constructor: inherited fields and deweyDecimal ---
+    Fiction f = new fiction("", "", "");
+    if (f.getTitle().equals("")) {
       System.out.println("constructor sets inherited title: passed");
     } else {
       System.out.println("constructor sets inherited title: failed");
     }
-    if (f.getCreator().equals("J.R.R. Tolkien")) {
+    if (f.getCreator().equals("")) {
       System.out.println("constructor sets inherited creator: passed");
     } else {
       System.out.println("constructor sets inherited creator: failed");
@@ -20,10 +20,10 @@ public calss FictionTester {
     } else {
       System.out.println("inherited availability defaults true: failed");
     }
-    if (f.getGenre().equals("fantasy")) {
-      System.out.println("constructor sets genre: passed");
+    if (n.getDeweyDecimal().equals()) {
+      System.out.println("constructor deweyDecimal: passed");
     } else { 
-      System.out.println("constructor sets genre: failed");
+      System.out.println("constructor sets deweyDecimal: failed");
     }
         
     // --- toString() override ---
