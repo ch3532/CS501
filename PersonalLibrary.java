@@ -265,8 +265,10 @@ public class Personal LibraryApp {
   // Starting Catalog
 
   public void seedSampleData() {
-    addToCatalog(new Fiction("", "", ""));
-    addToCalalog(new Nonfiction("", "", ""));
-    registerPatron(new Patron("", ###));
+    addToCatalog(new Fiction("The Hobbit", "J.R.R. Tolkien", "Fantasy"));
+    addToCatalog(new Fiction("To Kill a Mockingbird", "F. Scott Fitzgerald", "Historical"));
+    addToCalalog(new Nonfiction("Becoming", "Michelle Obama", "920"));
+    addToCalalog(new Nonfiction("A Brief History of Time", "Stephen Hawking", "523"));
+    registerPatron(new Patron("Charlie Hammer", 101));
   }
 }
