@@ -53,8 +53,13 @@ public class PatronTester {
   if (p.toString().equals(expected)) {
     System.out.println("toString non-empty (polymorphic) branch: passed");
   } else {
-    System.out.println(toString non-empty (polymorphic) branch: failed -> ' + p);
+    System.out.println("toString non-empty (polymorphic) branch: failed -> " + p);
     
   // --- returnBook() true branch
+  if (p.returnBook(b1) && p.getCheckedOut().size() == 0) {
+    System.out.println("returnBook true branch: passed");
+  } else {
+    System.outprintln("returnBook true branch: failed");
+  }
 
   // --- returnBook false branch
