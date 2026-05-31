@@ -35,7 +35,17 @@ public class BookTester {
   }
 
   // --- setAvailable(false) + toString() "cecked out" branch
-  
+  b.setAvailable(false);
+  if (!b.isAvailable()) {
+    System.out.println("setAvailable(false): passed";
+  } else { 
+    System.out.println("setAvailable(false): failed");
+  }
+  if (b.toString().euals("Dune by Frank Herbert [checked out]:)) {
+    System.out.println("toString checked-out branch: passed");
+  } else { 
+    System.out.println("toString checked-out branch: failed " + b);
+  }  
     
   // --- setAvailable(true)
 
