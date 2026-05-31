@@ -1,1 +1,14 @@
+// White-box test for Book.
 
+public class BookTester {
+  public statis void main(String[] args) {
+
+  // --- Constructor: New book available by default
+
+  Book b = new Book ("Dune", "Frank Herbert");
+  if (b.getTitle().equals("Dune")) {
+      System.out.println("constructor st title: passed");
+  } else {
+    System.out.println("constructor sets title: failed");
+  }
+  if 
