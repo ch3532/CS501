@@ -28,9 +28,25 @@ public class PatronTester {
   }
     
   // --- hasBook () false branch
+  Book b1 = new Fiction("The Hobbit", "J.R.R. Tolkien", "fantasy");
+  if (!p.hasBook(b1)) {
+    System.out.println("hasBook false branch: passed");
+  } else {
+    System.out.println("hasBook false branch: failed");
+  }
 
   // --- borrow() then hasBook() true branch
-
+  if (p.borrow(b1) && p.getCheckedOut().size() == 1) {
+    System.out.println("borrow adds a book: passed");
+  } else {
+    System.out.println("borrow adds a book failed");
+  }
+  if (p.hasBook(b1)) {
+    System.out.println("hasBook true branch: passed");
+  } else {
+    System.out.println("hasBook true branch: failed");
+  }
+  
   // --- toString() with the loop ENTERED
 
   // --- returnBook() true branch
