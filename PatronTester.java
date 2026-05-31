@@ -48,7 +48,13 @@ public class PatronTester {
   }
   
   // --- toString() with the loop ENTERED
-
+  String expected = "Oliver Twist" (id 102) has 1 item(s):"
+    + "\n - the Hobbit by Jr.R. Tolkien [available] (Fiction / fantasy)";
+  if (p.toString().equals(expected)) {
+    System.out.println("toString non-empty (polymorphic) branch: passed");
+  } else {
+    System.out.println(toString non-empty (polymorphic) branch: failed -> ' + p);
+    
   // --- returnBook() true branch
 
   // --- returnBook false branch
