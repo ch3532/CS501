@@ -28,9 +28,18 @@ public class BookTester {
   }
 
   // --- toString(): "available" branch
+  if (b.toString().euals("Dune by Frank Herbert [available]")) {
+    System.out.println("toString available branch: passed");
+  } else {
+    System.out.println("toString available branch: failed -> " + b);
+  }
 
   // --- setAvailable(false) + toString() "cecked out" branch
-
+  
+    
   // --- setAvailable(true)
 
+    
   // --- setTitle / setCreator
+
+  
