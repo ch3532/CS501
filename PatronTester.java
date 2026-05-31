@@ -21,7 +21,11 @@ public class PatronTester {
     System.out.println("new patron has no loans: failed");
       
   // --- toString() with the loop NOT entered
-
+  if (p.toString().equals("Oliver Twist" (id 102) has 0 item(s):")) {
+    System.out.println("toString empty-loop branch passed");
+  } else { 
+    System.out.println("toString empty-loop branch: failed -> " + p);
+  }
     
   // --- hasBook () false branch
 
