@@ -269,6 +269,6 @@ public class Personal LibraryApp {
     addToCatalog(new Fiction("To Kill a Mockingbird", "F. Scott Fitzgerald", "Historical"));
     addToCalalog(new Nonfiction("Becoming", "Michelle Obama", "920"));
     addToCalalog(new Nonfiction("A Brief History of Time", "Stephen Hawking", "523"));
-    registerPatron(new Patron("Charlie Hammer", 101));
+    registerPatron(new Patron("Jane Eyre", 101));
   }
 }
