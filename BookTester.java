@@ -7,8 +7,30 @@ public class BookTester {
 
   Book b = new Book ("Dune", "Frank Herbert");
   if (b.getTitle().equals("Dune")) {
-      System.out.println("constructor st title: passed");
+    System.out.println("constructor sets title: passed");
   } else {
     System.out.println("constructor sets title: failed");
   }
-  if 
+  if (b.getCreator().equals("Frank Herbert")) {
+    System.out.println("constructor sets creator: passed");
+  } else {
+    System.out.println("constructor sets creator: failed");
+  } 
+  if (b.getTitle().equals("Dune")) {
+    System.out.println("constructor st title: passed");
+  } else {
+    System.out.println("constructor sets title: failed");
+  }
+  if (b.isAvailable()) {
+    System.out.println("new book starts available: passed");
+  } else {
+    System.out.println("new books starts available: failed");
+  }
+
+  // --- toString(): "available" branch
+
+  // --- setAvailable(false) + toString() "cecked out" branch
+
+  // --- setAvailable(true)
+
+  // --- setTitle / setCreator
