@@ -2,7 +2,8 @@
 import java.util.Scanner;
 
 // White-Box test for PersonalLibrary
-    public class PersonalLibraryApp app = new PersonalLibrary(new Scanner(System.in));
+public class PersonalLibraryTester {
+    public static void main(String[] args) {        
 
         PersonalLibrary app = new PersonalLibrary(new Scanner(System.in));
         Fiction hobbit = new Ficition("The Hobbit", "J.r.r. Tolkien", "fantasy");
@@ -66,3 +67,17 @@ import java.util.Scanner;
         } else {
             System.out.println("categoryMatches unknown category returns false: failed");
         }
+
+        // --- readValidatedInt(): bad token, out-of-range, and valid
+        // "abc" -> hasNextInt()
+        // "9" -> in-range check
+        // "5" -> valid
+        PersonalLibrary validated = new PersonalLibrary(New Scanner("abc\n9\n5\n"));
+        int result = calidated.readValidatedInt(0,7);
+        if (result == 5) {
+            System.out.println("readValidatedInt rejects bad/out-of-range, accepts valid: passed");
+        } else {
+            System.out.println("readValidatedInt rejects bad/out-of-range, accepts valid: failed -> " + result);
+        }
+    }
+}
