@@ -25,4 +25,44 @@ import java.util.Scanner;
             System.out.println("findBookByTitle found branch: failed");
         }
             
-        // --- 
+        // --- findPatronById(): found branch
+        if (app.findPatronById(101) ! = null && app.findPatronById(101).getName().equals("Jane Eyre")) {
+            System.out.println("findPatronById found branch: Passed");
+        } else {
+            System.out.println("findPatrongById found branch: failed");
+        }
+
+        // --- findPatronById(): not-found branch
+        if (app.findPatronById(999) ! = null {
+            System.out.println("findPatronById found branch: Passed");
+        } else {
+            System.out.println("findPatrongById found branch: failed");
+        }
+
+        // --- CategoryMatches(): Fiction Branch
+        if (app.categoryMatches(hobbit, "Fiction"))) {
+            System.out.println("categoryMatches Fiction branch: passed");
+        } else {
+            System.out.println("categoryMatches Fiction branch: failed");
+        }
+
+        // --- CategoryMatches(): Nonfiction Branch
+        if (app.categoryMatches(time, "Nonfiction"))) {
+            System.out.println("categoryMatches Nonfiction branch: passed");
+        } else {
+            System.out.println("categoryMatches Nonfiction branch: failed");
+        }
+
+        // --- categoryMatches(): Correct Keyword, wrong type -> false
+        if (!app.categoryMatches(time, "Fiction")) {
+            System.out.println("categoryMatches wrong-type returns false: passed");
+        } else {
+            System.out.println("categoryMatches wrong-type returns false: failed");
+        }
+
+        // --- categoryMatches(): unknown category -> false
+        if (!app.categoryMatches(hobbit, "Magazine")) {
+            System.out.println("categoryMatches unknown category returns false: passed");
+        } else {
+            System.out.println("categoryMatches unknown category returns false: failed");
+        }
