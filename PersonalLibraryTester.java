@@ -12,9 +12,17 @@ import java.util.Scanner;
         app.registerPatron(new Patron("Jane Eyre", 101))
 
         // --- findBookByTitle(): found branch
-
+        if (app.findBoolByTitle("the hobbit") == hobbit) {
+            System.out.println("findBookByTitle found branch: passed");
+        } else {
+            System.out.println("findBookByTitle found branch: failed");
+        }
             
         // --- findBookByTitle(): not-found branch
-
+        if (app.findBoolByTitle("Nonexistent") == null) {
+            System.out.println("findBookByTitle found branch: passed");
+        } else {
+            System.out.println("findBookByTitle found branch: failed");
+        }
             
         // --- 
