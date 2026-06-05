@@ -21,4 +21,5 @@ public class Fiction extends Book {
   public String toString() {
     return super.toString() + " (Fiction / " + genre + ")";
   }
+
 }

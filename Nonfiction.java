@@ -10,7 +10,7 @@ public class Nonfiction extends Book {
   }
 
   public String getDeweyDecimal() {
-    return DeweyDecimal;
+    return deweyDecimal;
   }
 
   public void setDeweyDecimal(String d) {
@@ -19,6 +19,7 @@ public class Nonfiction extends Book {
 
   // Subclass override
   public String toString() {
-    return super.toString() + " (Nonfiction / Dewey " + genre + ")";
+    return super.toString() + " (Nonfiction / Dewey " + deweyDecimal + ")";
   }
+
 }

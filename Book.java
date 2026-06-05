@@ -3,14 +3,14 @@
 // Title, creator, and available
 // Available = True, Lent = False
 
-Public class Book {
+public class Book {
   private String title;
   private String creator; // author
   private boolean available; // T or F
 
 // New books are automatically available
 
-  Public Book(String title, String creator) {
+  public Book(String title, String creator) {
     this.title = title;
     this.creator = creator;
     this.available = true;
@@ -49,6 +49,7 @@ Public class Book {
     } else {
       status = "checked out";
     }
-    return title + " by " + "  [" + status + "]";
+    return title + " by " + creator + "  [" + status + "]";
   }
+
 }
