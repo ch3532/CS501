@@ -1,10 +1,10 @@
 // White-box test for Fiction.
 
-public calss FictionTester {
-  public static void main(string[] args) {
+public class FictionTester {
+  public static void main(String[] args) {
 
     // --- Constructor: inherited fields and Genre ---
-    Fiction f = new fiction("The Hobbit", "J.R.R. Tolkien", "fantasy");
+    Fiction f = new Fiction("The Hobbit", "J.R.R. Tolkien", "fantasy");
     if (f.getTitle().equals("The Hobbit")) {
       System.out.println("constructor sets inherited title: passed");
     } else {
@@ -15,7 +15,7 @@ public calss FictionTester {
     } else {
       System.out.println("constructor sets inherited creator: failed");
     }
-    if (f.Available()) {
+    if (f.isAvailable()) {
       System.out.println("inherited availability defaults true: passed");
     } else {
       System.out.println("inherited availability defaults true: failed");
@@ -35,14 +35,14 @@ public calss FictionTester {
       System.out.println("toString override available: failed -> " + f);
     }
 
-    // --- tostring() override ---
+    // --- toString() override ---
     // after checkout
     // uses inherited setAvailable
     f.setAvailable(false);
     if (f.toString().equals("The Hobbit by J.R.R. Tolkien [checked out] (Fiction / fantasy)")) {
-      System.out.println("toString override available: passed");
+      System.out.println("toString override checked out: passed");
     } else {
-      System.out.println("toString override available: failed -> " + f);
+      System.out.println("toString override checked out: failed -> " + f);
     }
 
     // --- setGenre ---
@@ -52,3 +52,6 @@ public calss FictionTester {
     } else {
       System.out.println("setGenre: failed");
     }
+  }
+
+}
